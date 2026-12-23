@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official information, privacy policy and terms of service for Color Worlds.">
+  <title>Color Worlds — Official Information</title>
+  <style>
+    :root{color-scheme:light;--ink:#17243b;--muted:#58677d;--accent:#426b78;--paper:#f4f7fb;--card:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    main{max-width:760px;margin:9vh auto;padding:24px}.hero,.links{background:var(--card);border-radius:20px;padding:clamp(24px,5vw,44px);box-shadow:0 8px 30px #17243b10}
+    .hero{background:linear-gradient(135deg,#314f60,#547d83);color:white}.hero p{color:#e5eff2}
+    h1{font-size:clamp(2rem,7vw,3rem);line-height:1.15;margin:0 0 12px}h2{margin-top:0}
+    .links{margin-top:18px;display:grid;gap:14px}a{color:#315f75;font-weight:650;text-decoration:none}a:hover{text-decoration:underline}
+    .link{padding:16px;border:1px solid #e3eaf0;border-radius:12px}footer{color:var(--muted);font-size:.9rem;text-align:center;margin:24px}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>Color Worlds</h1>
+      <p>Welcome to the official information page for Color Worlds.</p>
+    </section>
+    <section class="links" aria-labelledby="info">
+      <h2 id="info">Legal information</h2>
+      <div class="link"><a href="./privacy-policy.html">Privacy Policy</a><br><span>Learn how information may be handled when you use the app.</span></div>
+      <div class="link"><a href="./terms-of-service.html">Terms of Service</a><br><span>Read the terms that apply to your use of the app.</span></div>
+    </section>
+    <footer>© <span id="year">2026</span> Color Worlds. All rights reserved.</footer>
+  </main>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
